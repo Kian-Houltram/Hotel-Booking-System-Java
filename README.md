@@ -1,2 +1,3 @@
 # Hotel-Booking-System-Java
 A Java-based hotel booking system created as part of university coursework. This console application allows users to view available rooms, make bookings, and calculate total costs (including tax) using data from a text file. Built with switch-case menus, file handling, and basic input validation as an early programming project.
+This was one of my earliest university coursework projects, focused on learning the fundamentals of Java. While simpler than my later projects (e.g. smartphone web app, climate visualisations), it demonstrates my progression from console applications to more advanced, full-stack and data-driven applications.
